@@ -1,3 +1,7 @@
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Status](https://img.shields.io/badge/Status-Active-success)
+![License](https://img.shields.io/badge/License-MIT-green)
+
 # 🧠 Machine Learning Learning Journey — Practice, Tutorials & Projects
 
 Welcome to my Machine Learning repository!  
@@ -47,7 +51,7 @@ All code is written while learning from **Coding With Sagar**, **WsCube Tech**, 
 
 ### 1️⃣ Clone the repository
 ```bash
-git clone https://github.com/your-username/your-repo-name.git
+git clone https://github.com/PrathamSinghal001/Machine-Learning-Journey-NoteBook.git
 ```
 
 2️⃣ Install dependencies
