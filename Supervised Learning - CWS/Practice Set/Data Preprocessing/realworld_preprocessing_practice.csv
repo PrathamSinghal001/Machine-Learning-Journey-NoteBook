@@ -1,0 +1,19 @@
+EmployeeID,Name,Age,Gender,Department,City,ExperienceYears,MonthlySalary,PerformanceScore,PromotionEligible
+101,Arjun,28,Male,Sales,delhi,3,42000,78,Yes
+102,Priya,26,Female,Finance,Mumbai,2,51000,85,No
+103,Rohan,35,male,IT,bangalore,10,92000,,Yes
+104,Simran,29,Female,Human Resources,delhi,4,59000,74,No
+105,Neeraj,,Male,IT,Chennai,7,75000,88,Yes
+106,Ananya,32,FEMALE,Finance,mumbai,,68000,92,Yes
+107,Kabir,41,Male,Sales,Bangalore,15,118000,65,No
+108,Tina,27,Female,IT,delhi,3,,80,Yes
+109,Ritesh,30,Male,finance,Chennai,5,62000,69,No
+110,Divya,33,female,IT,chennai,9,83000,95,Yes
+111,Harsh,45,Male,Sales,Mumbai,20,140000,58,No
+112,Sara,24,Female,IT,DELHI,1,48000,73,No
+113,Vikas,40,MALE,Operations,bangalore,14,102000,90,Yes
+114,Nisha,31,Female,operations,mumbai,6,70000,84,Yes
+115,Deepak,,male,Finance,Chennai,8,76000,79,No
+116,Asha,27,female,IT,mumbai,2,52000,,No
+117,Karan,38,Male,Sales,Delhi,12,99000,87,Yes
+118,Meera,30,Female,Human Resources,chennai,,61000,82,Yes

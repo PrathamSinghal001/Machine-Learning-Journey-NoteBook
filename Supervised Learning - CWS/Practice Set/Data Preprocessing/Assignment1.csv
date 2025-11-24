@@ -1,0 +1,16 @@
+Name,Age,Gender,City,StudyHours,TestScore,Passed
+Aman,21,Male,Delhi,2,55,Yes
+Priya,22,Female,Mumbai,4,78,Yes
+Rohit,,Male,Bangalore,1,40,No
+Neha,20,Female,delhi,3,62,Yes
+Kabir,23,Male,Chennai,,50,No
+Simran,21,Female,Mumbai,5,85,Yes
+Arjun,24,Male,Bangalore,2,48,No
+Meera,22,Female,Chennai,4,,Yes
+Sameer,25,Male,Mumbai,3,60,Yes
+Divya,23,Female,Delhi,1,45,No
+Isha,20,Female,Chennai,2,52,Yes
+Ravi,26,Male,Bangalore,3,,No
+Tanya,24,Female,mumbai,,74,Yes
+Imran,22,Male,Delhi,4,68,Yes
+Sneha,23,Female,Chennai,5,82,Yes
